@@ -4,22 +4,22 @@
 - uninstall PostgreSQL - [link](https://postgresapp.com/documentation/remove.html)
 
 ### Configuration (Step by Step)
-1. install PostgreSQL using homebrew
+#### 1. install PostgreSQL using homebrew
 ```
 $ brew install postgresql
 ```
 
-2. start postgreSQL server (important!)
+#### 2. start postgreSQL server (important!)
 ```
 $ pg_ctl -D /usr/local/var/postgres start
 ```
 
-3. configure postgre | enter postgre shell
+#### 3. configure postgre | enter postgre shell
 ```
 $ psql postgres
 ```
 examples of some commands:
-- see what users are installed:
+see what users are installed:
 ```
 postgres=# \du
 ```
@@ -28,7 +28,7 @@ postgres=# \du
 postgres=# \q
 ```
 
-4. Create Role (user)
+#### 4. Create Role (user)
 ```
 postgres=# CREATE ROLE patrick WITH LOGIN PASSWORD 'Getting started'; 
 postgres=# \du
@@ -40,7 +40,7 @@ documentation for create role - [link](https://www.postgresql.org/docs/9.5/sql-c
 createuser patrick --createdb
 ```
 
-5. Add permission to user
+#### 5. Add permission to user
 ```
 postgres=# ALTER ROLE patrick CREATEDB; 
 postgres=# \du 
