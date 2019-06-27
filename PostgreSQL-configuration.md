@@ -1,10 +1,9 @@
+### Install & Uninstall Guide
 - [install guide](https://www.datacamp.com/community/tutorials/installing-postgresql-windows-macosx)
-
 - [installation guide](http://www.postgresqltutorial.com/install-postgresql/)
-
 - uninstall PostgreSQL - [link](https://postgresapp.com/documentation/remove.html)
 
-Step by Step:
+### Configuration (Step by Step)
 1. install PostgreSQL using homebrew
 ```
 $ brew install postgresql
@@ -36,6 +35,10 @@ postgres=# \du
 ```
 documentation for create role - [link](https://www.postgresql.org/docs/9.5/sql-createrole.html)
 - can set password, permission, valid period, etc.
+- can specify abilities of users, eg., create db
+```
+createuser patrick --createdb
+```
 
 5. Add permission to user
 ```
@@ -43,3 +46,6 @@ postgres=# ALTER ROLE patrick CREATEDB;
 postgres=# \du 
 postgres=# \q # quits
 ```
+
+So far, postgre basic configuration & settings has finished!
+
