@@ -98,7 +98,7 @@ Problem: after opening pgAdmin in web, fail to load database via server with err
 
 解法：
 If you installed Postgres from homebrew then you need to run /usr/local/opt/postgres/bin/createuser -s postgres in your terminal => 这样才能create 一个role叫做postgres, 作为superuser 
-(图）
+![图](https://github.com/yuanlii/Postgre_project/blob/master/img/create_superUser.png)
 --> 但是这样可能有两个superuser存在，可以吗？ 事实证明OK!
 
 #### Connect to local database via server: 
