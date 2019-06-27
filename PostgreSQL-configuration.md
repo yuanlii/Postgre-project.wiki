@@ -101,7 +101,7 @@ If you installed Postgres from homebrew then you need to run /usr/local/opt/post
 (图）
 --> 但是这样可能有两个superuser存在，可以吗？ 事实证明OK!
 
-#### Connect to local database via server 
+#### Connect to local database via server: 
 - used to create new server in GUI
 
 To connect to your local database:
