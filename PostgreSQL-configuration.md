@@ -14,7 +14,8 @@ $ brew install postgresql
 $ pg_ctl -D /usr/local/var/postgres start
 ```
 
-#### 3. configure postgre | enter postgre shell
+#### 3. configure postgre 
+Each time to enter postgre shell need to type in the following in shell:
 ```
 $ psql postgres
 ```
@@ -48,4 +49,30 @@ postgres=# \q # quits
 ```
 
 So far, postgre basic configuration & settings has finished!
+
+### Database commands
+specify user when do further database configuration:
+```
+psql postgres -U patrick 
+```
+当user specified之后，变成postgres => ...
+```
+Yuanlii:PostgreSQL liyuan$ psql postgres -U yuanlii
+psql (11.3)
+Type "help" for help.
+```
+在specify users之后，同理也可以做create db等functions
+```
+postgres=> CREATE DATABASE sample_db_2;
+CREATE DATABASE
+```
+Can grant privileges to user, using the following commands:
+```
+postgres=> GRANT ALL PRIVILEGES ON DATABASE super_awesome_application TO patrick;
+```
+some of the common commands:
+- "\list": lists all the databases in Postgres
+- "\connect": connect to a specific database
+- "\dt": list the tables in the currently connected database
+
 
