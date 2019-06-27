@@ -15,7 +15,7 @@ $ brew install postgresql
 $ pg_ctl -D /usr/local/var/postgres start
 ```
 
-3. configure postgre
+3. configure postgre | enter postgre shell
 ```
 $ psql postgres
 ```
@@ -34,6 +34,8 @@ postgres=# \q
 postgres=# CREATE ROLE patrick WITH LOGIN PASSWORD 'Getting started'; 
 postgres=# \du
 ```
+documentation for create role - [link](https://www.postgresql.org/docs/9.5/sql-createrole.html)
+- can set password, permission, valid period, etc.
 
 5. Add permission to user
 ```
