@@ -76,5 +76,13 @@ some of the common commands:
 - \dt: list the tables in the currently connected database
 - \q: quit
 
+alter database by using ALTER DATABASE ...
+```
+postgres=> ALTER DATABASE sample_db_2 RENAME TO sample_db_3;
+```
+[ALTER DATABASE documentation](https://www.postgresql.org/docs/9.5/sql-alterdatabase.html)
+
+Now that we have created our user, created a database, and given the user permissions to use the database.
+
 
 
