@@ -71,8 +71,8 @@ Can grant privileges to user, using the following commands:
 postgres=> GRANT ALL PRIVILEGES ON DATABASE super_awesome_application TO patrick;
 ```
 some of the common commands:
-- "\list": lists all the databases in Postgres
-- "\connect": connect to a specific database
+- \list: lists all the databases in Postgres
+- \connect: connect to a specific database
 - "\dt": list the tables in the currently connected database
 
 
