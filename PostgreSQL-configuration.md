@@ -87,6 +87,7 @@ Now that we have created our user, created a database, and given the user permis
 
 ### PostgreSQL GUI
 1. pgAdmin (https://www.pgadmin.org/)
+[link](https://www.postgresql.org/ftp/pgadmin/pgadmin4/v4.8/macos/) to download
 To get started with pgAdmin, simply:
 - Download it at https://www.pgadmin.org/download/macos4.php
 - Double-click the downloaded disc image (DMG) file in your Downloads folder
@@ -99,6 +100,23 @@ Problem: after opening pgAdmin in web, fail to load database via server with err
 If you installed Postgres from homebrew then you need to run /usr/local/opt/postgres/bin/createuser -s postgres in your terminal => 这样才能create 一个role叫做postgres, 作为superuser 
 (图）
 --> 但是这样可能有两个superuser存在，可以吗？ 事实证明OK!
+
+#### Connect to local database via server 
+- used to create new server in GUI
+
+To connect to your local database:
+- Right-click on ‘Servers’ and select Create => Server
+- Give it an easy to remember name and uncheck the “Connect Now” box
+- For server address, enter localhost
+- You can leave the default values entered in the boxes
+- If you changed the postgres user password above, enter it in the password box
+(图）
+- Click ‘Save’ to save it
+- Your new server will appear in the list of servers
+- Click your new server and enter the password one more time to connect
+
+You’re done! - [source tutorial](https://www.codementor.io/engineerapart/getting-started-with-postgresql-on-mac-osx-are8jcopb)
+
 
 
 
