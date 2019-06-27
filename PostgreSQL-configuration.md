@@ -89,7 +89,7 @@ postgres=> ALTER DATABASE sample_db_2 RENAME TO sample_db_3;
 Now that we have created our user, created a database, and given the user permissions to use the database.
 
 ### PostgreSQL GUI
-1. pgAdmin (https://www.pgadmin.org/)
+1. pgAdmin (https://www.pgadmin.org/) -- 最常用
 [link](https://www.postgresql.org/ftp/pgadmin/pgadmin4/v4.8/macos/) to download
 To get started with pgAdmin, simply:
 - Download it at https://www.pgadmin.org/download/macos4.php
@@ -120,6 +120,9 @@ To connect to your local database:
 
 You’re done! - [source tutorial](https://www.codementor.io/engineerapart/getting-started-with-postgresql-on-mac-osx-are8jcopb)
 
+2. Postico (https://eggerapps.at/postico/)
+3. Navicat (https://www.navicat.com/products/navicat-for-postgresql)
 
-
+Other reference:
+- [PostgreSQL and PostGIS installation in Mac OS](https://medium.com/@Umesh_Kafle/postgresql-and-postgis-installation-in-mac-os-87fa98a6814d)
 
