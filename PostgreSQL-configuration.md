@@ -85,5 +85,18 @@ postgres=> ALTER DATABASE sample_db_2 RENAME TO sample_db_3;
 
 Now that we have created our user, created a database, and given the user permissions to use the database.
 
+### PostgreSQL GUI
+1. pgAdmin (https://www.pgadmin.org/)
+To get started with pgAdmin, simply:
+- Download it at https://www.pgadmin.org/download/macos4.php
+- Double-click the downloaded disc image (DMG) file in your Downloads folder
+- Drag the pgAdmin 4 app to your Applications folder
+- Find pgAdmin in Launchpad and launch the app.
+
+Problem: after opening pgAdmin in web, fail to load database via server with error message "FATAL: role "postgres" does not exist"
+
+解法：
+If you installed Postgres from homebrew then you need to run /usr/local/opt/postgres/bin/createuser -s postgres in your terminal => 这样才能create 一个role叫做postgres, 作为superuser --> 但是这样可能有两个superuser存在，可以吗？
+
 
 
