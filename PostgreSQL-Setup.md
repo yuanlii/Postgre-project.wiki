@@ -89,6 +89,8 @@ postgres=> ALTER DATABASE sample_db_2 RENAME TO sample_db_3;
 Now that we have created our user, created a database, and given the user permissions to use the database.
 
 ### PostgreSQL GUI
+双击application 里的图标launch
+
 1. pgAdmin (https://www.pgadmin.org/) -- 最常用
 [link](https://www.postgresql.org/ftp/pgadmin/pgadmin4/v4.8/macos/) to download
 To get started with pgAdmin, simply:
