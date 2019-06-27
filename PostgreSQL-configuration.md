@@ -35,6 +35,9 @@ postgres=# \q
 postgres=# CREATE ROLE patrick WITH LOGIN PASSWORD 'Getting started'; 
 postgres=# \du
 ```
+![img](https://github.com/yuanlii/Postgre_project/blob/master/img/Screen%20Shot%202019-06-26%20at%2022.33.26.png)
+
+
 documentation for create role - [link](https://www.postgresql.org/docs/9.5/sql-createrole.html)
 - can set password, permission, valid period, etc.
 - can specify abilities of users, eg., create db
