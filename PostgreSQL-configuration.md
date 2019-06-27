@@ -110,7 +110,7 @@ To connect to your local database:
 - For server address, enter localhost
 - You can leave the default values entered in the boxes
 - If you changed the postgres user password above, enter it in the password box
-(图）
+![图](https://github.com/yuanlii/Postgre_project/blob/master/img/Screen%20Shot%202019-06-27%20at%2000.06.21.png)
 - Click ‘Save’ to save it
 - Your new server will appear in the list of servers
 - Click your new server and enter the password one more time to connect
