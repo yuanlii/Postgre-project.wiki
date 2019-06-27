@@ -96,7 +96,8 @@ To get started with pgAdmin, simply:
 Problem: after opening pgAdmin in web, fail to load database via server with error message "FATAL: role "postgres" does not exist"
 
 解法：
-If you installed Postgres from homebrew then you need to run /usr/local/opt/postgres/bin/createuser -s postgres in your terminal => 这样才能create 一个role叫做postgres, 作为superuser --> 但是这样可能有两个superuser存在，可以吗？
+If you installed Postgres from homebrew then you need to run /usr/local/opt/postgres/bin/createuser -s postgres in your terminal => 这样才能create 一个role叫做postgres, 作为superuser 
+--> 但是这样可能有两个superuser存在，可以吗？ 事实证明OK!
 
 
 
