@@ -3,6 +3,7 @@
 - [installation guide](http://www.postgresqltutorial.com/install-postgresql/)
 - uninstall PostgreSQL - [link](https://postgresapp.com/documentation/remove.html)
 
+Below main tutorial 参考 - [link](https://www.codementor.io/engineerapart/getting-started-with-postgresql-on-mac-osx-are8jcopb)
 ### Configuration (Step by Step)
 #### 1. install PostgreSQL using homebrew
 ```
