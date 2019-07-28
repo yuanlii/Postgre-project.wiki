@@ -14,6 +14,10 @@ $ brew install postgresql
 ```
 $ pg_ctl -D /usr/local/var/postgres start
 ```
+can also stop server manually by using this command:
+```
+$ pg_ctl -D /usr/local/var/postgres stop
+```
 
 #### 3. configure postgre 
 Each time to enter postgre shell need to type in the following in shell:
